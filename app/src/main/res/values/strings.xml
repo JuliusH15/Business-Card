@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Business Card</string>
+    <string name="logo_content_description">Android logo</string>
+    <string name="full_name">Julius H.</string>
+    <string name="job_title">Junior Android Developer</string>
+    <string name="phone_icon">Phone icon</string>
+    <string name="phone_number">555-555-5555</string>
+    <string name="social_media_icon">Share icon</string>
+    <string name="social_media_handle">\@social_media_handle</string>
+    <string name="email_icon">Email icon</string>
+    <string name="email_address">abc123@gmail.com</string>
+</resources>
